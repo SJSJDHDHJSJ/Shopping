@@ -1,0 +1,53 @@
+.navbar {
+  height: 42px;
+  background: black;
+  display: grid;
+  grid-template-columns: 80px 1fr auto;
+  align-items: center;
+  padding: 0 40px;
+}
+
+.menu-btn {
+  color: white;
+  font-size: 28px;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  justify-content: center;
+  gap: 55px;
+}
+
+.nav-links li {
+  color: white;
+  font-size: 12px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.nav-icons {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  color: white;
+}
+
+.nav-icons span {
+  font-size: 12px;
+}
+
+.nav-icons .fa-heart {
+  color: #ff5b5b;
+}
+
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 20px;
+    grid-template-columns: 50px 1fr auto;
+  }
+
+  .nav-links {
+    display: none;
+  }
+}
